@@ -739,21 +739,21 @@ I'm the first author of paper such as AudioLDM, AudioLDM 2, NaturalSpeech, Voice
 
 **Selected Awards:**
 
-- [AudioLDM 2](https://ieeexplore.ieee.org/document/10530074) (2026 IEEE SPS Best Paper Award)
-- Best Technical Paper Award (159th AES Convention)
+- [AudioLDM 2: Learning Holistic Audio Generation with Self-supervised Pretraining](https://ieeexplore.ieee.org/document/10530074) (2026 IEEE SPS Best Paper Award)
+- [Best Technical Paper Award](https://aes2.org/publications/elibrary-page/?id=23077) (159th AES Convention)
 - [Postgraduate Researcher of the Year Award](https://www.linkedin.com/pulse/cvssp-researcher-awarded-prestigious-award-cvssp-8y4we) (University of Surrey, CSEE, 2024)
 
 Highlighted research performed as the first author:
 
-- Text-to-audio generation model: [AudioLDM] and [AudioLDM2].
-- Unified song generation and editing model: [SongCraft].
-- Ultra-low bitrate audio codec: [Semanticodec]
-- Audio super-resolution model on any audio type and any sampling rate: [AudioSR].
-- First text-to-speech model that achieves on par CMOS with human recording: [NaturalSpeech].
-- Restore the quality of human speech signal regardless of how the signal is degraded: [VoiceFixer].
+- Text-to-audio generation model: [AudioLDM] and [AudioLDM2] (2023).
+- Unified song generation and editing model: [SongCraft] (2026).
+- Ultra-low bitrate audio codec: [Semanticodec] (2024).
+- Audio super-resolution model on any audio type and any sampling rate: [AudioSR] (2024).
+- First text-to-speech model that achieves on par CMOS with human recording: [NaturalSpeech] (2022).
+- Restore the quality of human speech signal regardless of how the signal is degraded: [VoiceFixer] (2022).
 - The music source separation system that achieves leading performance on Music Demixing Challenge 2021: [CWS-PResUNet].
-- Speech super-resolution model: [NVSR].
-- A module that makes the temporal-resolution of the spectrogram differentiable for efficient audio classification: [DiffRes].
+- Speech super-resolution model: [NVSR] (2022).
+- A module that makes the temporal-resolution of the spectrogram differentiable for efficient audio classification: [DiffRes] (2024).
 - Few-shot bioacoustic detection: The 2nd ranking system in the [DCASE 2022 Challenge] Task 5.
 
 <!-- **Check out my [papers gallery](#papers){:target="_self"} for more information.** -->
@@ -859,11 +859,7 @@ I also serve as a reviewer for the following conferences:
 
 <!-- <hr style="height:2px;border:none;color:#333;background-color:#333;" /> -->
 
-<!-- ## Updates from my twitter -->
-
 {% include image.html url="images/piano.jpg" caption="" width="250px" align="center" %}
-
-<!-- {% include twitter.html %} -->
 
 <!--Hyperlinks -->
 [School of Computer Science]: https://jsj.nwpu.edu.cn/en/Home.htm
