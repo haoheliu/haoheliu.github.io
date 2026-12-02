@@ -86,6 +86,24 @@ competitions:
 
 news:
     shown:
+      - time: 2026-11-24 &#127942;
+        note: Received the 2026 IEEE SPS Best Paper Award for AudioLDM 2 [<a href="https://ieeexplore.ieee.org/document/10530074">Paper</a>].
+      - time: 2026-09-24 &#128227;
+        note: UniFlow-Audio accepted by NeurIPS 2026 (poster, Sydney, Dec 6-12) [<a href="https://arxiv.org/abs/2509.24391">Paper</a>].
+      - time: 2026-09-14 &#128227;
+        note: SongCraft preprint released - unified song generation and editing with latent flow matching (first author) [<a href="https://arxiv.org/abs/2609.16315">Paper</a>].
+      - time: 2026-08-12 &#128100;
+        note: Invited talk at IEEE Signal Processing Society Webinar - AudioLDM 2 [<a href="https://personalpages.surrey.ac.uk/w.wang/invitedtalks/HaoheIEEESPSWebinar_12August2026.pdf">Slides</a>].
+      - time: 2026-06-10 &#128227;
+        note: Accepted by INTERSPEECH 2026 (long paper) - Which Speech Representation Better Matches Text-Native Reasoning? [<a href="https://arxiv.org/abs/2606.12199">Paper</a>].
+      - time: 2026-04-23 &#128227;
+        note: YuE poster presentation at ICLR 2026 (Rio de Janeiro) [<a href="https://iclr.cc/virtual/2026/poster/10008044">Poster</a>].
+      - time: 2026-03-14 &#128227;
+        note: Inference-time Scaling for Diffusion-based Audio Super-resolution published at AAAI 2026 [<a href="https://ojs.aaai.org/index.php/AAAI/article/view/38520">Paper</a>].
+      - time: 2026-03 &#128227;
+        note: Accepted by IEEE/ACM Transactions on Audio, Speech, and Language Processing! - DreamAudio [<a href="https://arxiv.org/abs/2509.06027">Paper</a>].
+      - time: 2026-01-18 &#128227;
+        note: SLAP accepted to ICASSP 2026 [<a href="https://arxiv.org/abs/2601.12594">Paper</a>].
       - time: 2025-10-20 &#128227;
         note: Best Technical Paper Award at the 159th AES Convention - Exploring the User Experience of AI-Assisted Sound Searching Systems for Creative Workflows [<a href="https://aes2.org/publications/elibrary-page/?id=23077">Paper</a>].
       - time: 2025-10-08 &#128100;
@@ -699,6 +717,7 @@ pubs:
 
 ---
 
+
 <!-- About me -->
 
 [![GitHub stars](https://img.shields.io/github/stars/haoheliu?style=social)](https://github.com/haoheliu) &nbsp;&nbsp; [![Twitter Follow](https://img.shields.io/twitter/follow/LiuHaohe?style=social)](https://twitter.com/LiuHaohe) &nbsp;&nbsp; [![LinkedIn](https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=0077B5)](https://www.linkedin.com/in/haohe-liu-4483a71a4/) &nbsp;&nbsp; [![Google Scholar](https://img.shields.io/badge/Google-Scholar-blue?style=flat-square&logo=google-scholar)](https://scholar.google.com/citations?user=g3O4lJMAAAAJ)
@@ -707,7 +726,7 @@ pubs:
 
 {% include image.html url="images/haohe_paris.jpg" caption="At the Pont de Bir-Hakeim, Paris (August 2024)" width="190px" align="right" %}
 
-I'm a Research Scientist at Meta FAIR (Seattle, WA, USA). I received my PhD at the [Centre for Vision Speech and Signal Processing] (CVSSP), University of Surrey, Guildford, UK. During my PhD, I was fortunate to be supervised by [Prof. Mark D. Plumbley], co-supervised by [Prof. Wenwu Wang]. And I was lucky to be jointly funded by [BBC R&D] and the Doctoral College.
+I'm a Research Scientist at Meta FAIR (Seattle, WA, USA). My current work focuses on enabling LLMs to perceive audio the way humans do, and as effectively as humans. I also work on more efficient learning recipes for speech language models. I received my PhD at the [Centre for Vision Speech and Signal Processing] (CVSSP), University of Surrey, Guildford, UK. During my PhD, I was fortunate to be supervised by [Prof. Mark D. Plumbley], co-supervised by [Prof. Wenwu Wang]. And I was lucky to be jointly funded by [BBC R&D] and the Doctoral College.
 
 <!-- In the CVSSP, I’m working as part of the [AI for Sound] project to develop new methods for automatic labelling of sound environments and events in broadcast audio, assisting production staff in finding and searching through content and helping the general public access archive content.  -->
 <!-- I’m also working closely with BBC R&D Audio Team on putting our audio recognition algorithms into production, such as generating machine tags in [BBC sound effect library]. -->
@@ -716,11 +735,18 @@ I'm a Research Scientist at Meta FAIR (Seattle, WA, USA). I received my PhD at t
 
 My research includes tasks related to the audio generative model, source separation, quality enhancement, and recognition, appeared in journals and conferences such as TPAMI, TASLP, JSTSP, ICML, AAAI, NeurIPS, INTERSPEECH, and ICASSP.
 
-I'm the first author of paper such as AudioLDM, AudioLDM 2, NaturalSpeech, VoiceFixer, SemantiCodec, MusicLDM, AudioSR, etc., with around 4500 citations. Most of my research studies are open-sourced. My open-source projects/checkpoints on GitHub have received over 10000 stars.
+I'm the first author of paper such as AudioLDM, AudioLDM 2, NaturalSpeech, VoiceFixer, SemantiCodec, MusicLDM, AudioSR, etc., with around 6700 citations. My paper [AudioLDM 2](https://ieeexplore.ieee.org/document/10530074) received the 2026 IEEE SPS Best Paper Award. I am also a recipient of the Best Technical Paper Award at the 159th AES Convention. Most of my research studies are open-sourced. My open-source projects/checkpoints on GitHub have received over 10000 stars.
+
+**Selected Awards:**
+
+- [AudioLDM 2](https://ieeexplore.ieee.org/document/10530074) (2026 IEEE SPS Best Paper Award)
+- Best Technical Paper Award (159th AES Convention)
+- [Postgraduate Researcher of the Year Award](https://www.linkedin.com/pulse/cvssp-researcher-awarded-prestigious-award-cvssp-8y4we) (University of Surrey, CSEE, 2024)
 
 Highlighted research performed as the first author:
 
 - Text-to-audio generation model: [AudioLDM] and [AudioLDM2].
+- Unified song generation and editing model: [SongCraft].
 - Ultra-low bitrate audio codec: [Semanticodec]
 - Audio super-resolution model on any audio type and any sampling rate: [AudioSR].
 - First text-to-speech model that achieves on par CMOS with human recording: [NaturalSpeech].
@@ -767,6 +793,7 @@ Please refer to my Google Scholar Page for the full publication list: [![Google 
 - Co-organizer of the [IEEE 2024 ICME Grand Challenge](https://2024.ieeeicme.org/grand-challenge-proposals/) "[Semi-supervised Acoustic Scene Classification under Domain Shift](https://arxiv.org/abs/2402.02694)"
 
 ### Talks
+- **2026:** IEEE Signal Processing Society Webinar - AudioLDM 2 (12 August)
 - **2024:** MIT CSAIL Spoken Language Systems group (16 May), UK Acoustic Network (6 March), [Spotify (20 June)](https://youtu.be/wuueGced_Pg), Télécom Paris Listen Lab (17 Oct), Shanghai Jiao Tong University (9 Nov)
 - **2023:** NetEase (17 Feb), TikTok (22 Feb), ByteDance (24 Feb), [Mila - Quebec AI Institute](https://www.youtube.com/watch?v=6qtL9_T8m3c) (26 Feb), Chinese Academy of Science (14 April),  Remin University of China (4 Oct), University of Cambridge (11 May), Huawei Helsinki R&D (11 Oct), Meta FAIR (1 Nov)
 
@@ -790,6 +817,7 @@ I also serve as a reviewer for the following conferences:
 
 - International Conference on Learning Representations **2026**
 - IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) **2024, 2025**
+- IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) **2027** (Meta-Reviewer, SLTC)
 - International Conference on Computer Vision (ICCV) **2025**
 - AAAI Conference on Artificial Intelligence **2026**
 - INTERSPEECH **2023, 2024, 2025**
@@ -855,6 +883,7 @@ I also serve as a reviewer for the following conferences:
 [AudioLDM]:https://audioldm.github.io/
 [Semanticodec]: https://haoheliu.github.io/SemantiCodec/
 [AudioLDM2]: https://audioldm.github.io/audioldm2
+[SongCraft]: https://arxiv.org/abs/2609.16315
 [AudioSR]: https://audioldm.github.io/audiosr
 [VoiceFixer]:https://github.com/haoheliu/voicefixer
 [CWS-PResUNet]:https://github.com/haoheliu/2021-ISMIR-MSS-Challenge-CWS-PResUNet
